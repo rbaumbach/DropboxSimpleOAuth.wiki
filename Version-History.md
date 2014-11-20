@@ -1,3 +1,7 @@
+## Version 0.0.2
+
+* Implementation changes only, no changes to interface
+
 ## Version 0.0.1
 
 * Original Version of DropboxSimpleOAuth
