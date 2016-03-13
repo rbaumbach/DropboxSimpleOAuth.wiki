@@ -1,3 +1,7 @@
+## Version 0.1.1
+
+* Minor update only. No interface changes made.
+
 ## Version 0.1.0
 
 * Completion block is now called after view controller is dismissed from the view.
